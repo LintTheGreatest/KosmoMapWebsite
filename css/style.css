@@ -1,6 +1,7 @@
 body {
     background-color: black;
     overflow: hidden;
+    margin: 0;
 }
 
 header {
@@ -9,6 +10,11 @@ header {
 }
 
 h1 {
+    color: lightgray;
+    display: inline-block;
+}
+
+h3 {
     color: lightgray;
     display: inline-block;
 }
@@ -101,6 +107,16 @@ sector 4 */
     z-index: 50;
 }
 
+#map {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+.leaflet-control-attribution {
+  display: none !important;
+}
+
 #viewport {
     overflow: hidden;
     width: 100%;
@@ -121,5 +137,5 @@ sector 4 */
     background: red;
     transform: translate(-50%, -50%);
     z-index: 10;
-    pointer-events: none;
+    pointer-events: auto;
 }
