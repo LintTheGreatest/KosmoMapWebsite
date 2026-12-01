@@ -209,4 +209,12 @@ viewport.addEventListener('click', (event) => {
 
   // Appends the marker to the canvas and resets the placingPOI state
   canvas.appendChild(marker);
+
+  marker.addEventListener('pointerover', () => {
+    
+  });
+
+  marker.addEventListener('pointerout', () => {
+    
+  });
 });
