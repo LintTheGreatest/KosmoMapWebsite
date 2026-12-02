@@ -13,6 +13,12 @@ h1 {
     display: inline-block;
 }
 
+h3 {
+    color: lightgray;
+    display: inline-block;
+
+}
+
 #addPOI {
     margin-left: 10px;
 }
@@ -121,5 +127,5 @@ sector 4 */
     background: red;
     transform: translate(-50%, -50%);
     z-index: 10;
-    pointer-events: none;
+    pointer-events: auto;
 }

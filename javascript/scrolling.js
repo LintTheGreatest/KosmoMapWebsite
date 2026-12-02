@@ -1,7 +1,7 @@
 const viewport = document.getElementById('viewport');
 const canvas = document.getElementById('canvas');
 
-let scale = 1;
+let scale = 0.1;
 let pointX = 0;
 let pointY = 0;
 
