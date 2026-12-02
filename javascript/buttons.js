@@ -217,4 +217,14 @@ viewport.addEventListener('click', (event) => {
   marker.addEventListener('pointerout', () => {
     
   });
+
+  marker.addEventListener('click', () => {
+    document.getElementById('name').value = marker.id;
+    // document.getElementById('shape').value = marker.shape;
+    // document.getElementBy
+    // document.getElementById('color').value = marker.color;
+    // document.getElementById('description').value = marker.description;
+    document.getElementById('coordinates').value = `${x}, ${y}`;
+    // document.getElementById('sector').value = marker.sector;
+  });
 });

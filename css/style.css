@@ -19,8 +19,50 @@ h3 {
     display: inline-block;
 }
 
+h4 {
+    color: rgb(25, 25, 25);
+    display: inline-block;
+    margin-left: 2px;
+    margin-bottom: 2px;
+    margin-top: 2px;
+}
+
+textarea {
+    field-sizing: content;
+    height: auto !important; /* Overrides any fixed height rules */
+    min-height: 40px;
+    width: 175px;
+    background-color: rgb(65, 65, 65);
+    color: lightgray;
+    margin-left: 10px;
+}
+
+.infoTxt {
+    margin-left: 10px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+}
+
 #addPOI {
     margin-left: 10px;
+}
+
+.collapseInfo {
+    position: absolute;
+    top: -2px;
+    right: -2px;
+    background-color: rgb(41, 41, 56);
+    border: 1px solid rgb(82, 82, 82);
+    border-radius: 6px;
+    color: lightgray;
+}
+
+.collapseInfo:hover {
+    background-color: rgb(50, 50, 70);
+}
+
+.collapseInfo:active {
+    background-color: rgb(30, 30, 40);
 }
 
 .galaxyImg {
@@ -93,12 +135,15 @@ sector 4 */
 }
 /* sector 4 end */
 
-.return {
+.POIInfo {
     position: fixed;
-    bottom: 0;
-    right: 0;
-    width: 100px;
-    height: 30px;
+    background-color: rgb(102, 103, 102);
+    border: 2px solid rgb(175, 175, 175);
+    border-radius: 12px;
+    top: 90px;
+    right: 20px;
+    width: 200px;
+    height: auto;
     z-index: 50;
 }
 

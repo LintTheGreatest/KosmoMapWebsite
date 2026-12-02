@@ -18,9 +18,19 @@
   </header>
 
   <main>
-    <!-- <nav class="returnNav">
-      <button type="button" class="return" onclick="resetView()">Return To Top</button>
-    </nav> -->
+
+    <nav class="POIInfo">
+      <h3 class="infoTxt">POI Information</h3>
+      <button type="button" class="collapseInfo">Collapse</button>
+      <br>
+      <h4>Name: <textarea type="text" id="name"></textarea></h4>
+      <h4>Shape: <textarea type="text" id="shape"></textarea></h4>
+      <h4>Color: <textarea type="text" id="color"></textarea></h4>
+      <h4>Desc: <textarea type="text" id="description"></textarea></h4>
+      <h4>Coords: <textarea type="text" id="coordinates"></textarea></h4>
+      <h4>Sector: <textarea type="text" id="sector"></textarea></h4>
+    </nav>
+    
     <div id="map">
       <div id="viewport">
         <div id="canvas">
@@ -38,11 +48,6 @@
         </div>
       </div>
     </div>
-
-    <article id="POIInfo">
-      <h3>POI Information</h3>
-      <p id="poiDetails"></p>
-    </article>
 
   </main>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
