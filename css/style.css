@@ -140,8 +140,8 @@ sector 4 */
     background-color: rgb(102, 103, 102);
     border: 2px solid rgb(175, 175, 175);
     border-radius: 12px;
-    top: 90px;
-    right: 20px;
+    top: 65px;
+    right: 5px;
     width: 200px;
     height: auto;
     z-index: 50;
