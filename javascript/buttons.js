@@ -9,7 +9,7 @@ let deletingPOI = false;
 
 let selectedPOI;
 
-const fields = ['name', 'shape', 'color', 'description', 'coordinates', 'sector'];
+const fields = ['name', 'width', 'height', 'border', 'borderRadius', 'color', 'description', 'coordinates', 'sector'];
 
 fields.forEach((field) => {
   document.getElementById(field).addEventListener('input', (event) => {
@@ -65,33 +65,32 @@ viewport.addEventListener('click', (event) => {
   const marker = document.createElement('span');
   marker.className = 'poi';
   let markerId = `${Date.now()}`; // Unique ID for the marker
-  marker.id = markerId;
+  let markerWidth = marker.style.width = '18px';
+  let markerHeight = marker.style.height = '18px';
+  let markerBorder = marker.style.border = '2px solid white';
+  let markerBorderRadius = marker.style.borderRadius = '50%';
+  let markerColor = marker.style.backgroundColor = 'red';
   marker.style.left = `${x}px`;
   marker.style.top = `${y}px`;
-
+  let canvas = document.getElementById('canvas');
   // Appends the marker to the canvas and resets the placingPOI state
   canvas.appendChild(marker);
 
-  marker.addEventListener('pointerover', () => {
-    
-  });
-
-  marker.addEventListener('pointerout', () => {
-    
-  });
 
   marker.addEventListener('click', () => {
     selectedPOI = marker;
-    document.getElementById('name').value = marker.dataset.name || marker.id;
-    // document.getElementById('shape').value = marker.shape;
-    // document.getElementBy
-    // document.getElementById('color').value = marker.color;
+    document.getElementById('name').value = marker.dataset.name || markerId;
+    document.getElementById('width').value = marker.dataset.width || markerWidth;
+    document.getElementById('height').value = marker.dataset.height || markerHeight;
+    document.getElementById('border').value = marker.dataset.border || markerBorder;
+    document.getElementById('borderRadius').value = marker.dataset.borderRadius || markerBorderRadius;
+    document.getElementById('color').value = marker.dataset.color || markerColor;
     // document.getElementById('description').value = marker.description;
     document.getElementById('coordinates').value = `${x.toFixed(2)}, ${y.toFixed(2)}`;
     // document.getElementById('sector').value = marker.sector;
 
     fields.forEach((field) => {
-      if (field !== 'name' && field !== 'coordinates') {
+      if (field !== 'name' && field !== 'coordinates' && field !== 'width' && field !== 'height' && field !== 'border' && field !== 'borderRadius' && field !== 'color') {
         document.getElementById(field).value = marker.dataset[field] || '';
       }
       
