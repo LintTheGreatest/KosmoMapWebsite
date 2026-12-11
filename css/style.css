@@ -47,24 +47,6 @@ textarea {
     margin-left: 10px;
 }
 
-.collapseInfo {
-    position: absolute;
-    top: -2px;
-    right: -2px;
-    background-color: rgb(41, 41, 56);
-    border: 1px solid rgb(82, 82, 82);
-    border-radius: 6px;
-    color: lightgray;
-}
-
-.collapseInfo:hover {
-    background-color: rgb(50, 50, 70);
-}
-
-.collapseInfo:active {
-    background-color: rgb(30, 30, 40);
-}
-
 .galaxyImg {
     position: absolute;
     margin: 0, auto;
@@ -135,16 +117,35 @@ sector 4 */
 }
 /* sector 4 end */
 
+#collapsableInfo {
+    direction: ltr;
+}
+
 .POIInfo {
     position: fixed;
     background-color: rgb(102, 103, 102);
     border: 2px solid rgb(175, 175, 175);
     border-radius: 12px;
-    top: 65px;
+    top: 5px;
     right: 5px;
-    width: 200px;
+    width: 300px;
     height: auto;
     z-index: 50;
+}
+
+/* @media (min-height: 830px) {
+    .POInfo {
+        width: 200px;
+    }
+} */
+
+.POIInfo[open] {
+    resize: both;
+    direction: rtl;
+    overflow: auto;
+    min-width: 200px;
+    max-width: 100%;
+    min-height: 100px;
 }
 
 #map {

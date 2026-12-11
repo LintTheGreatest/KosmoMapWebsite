@@ -68,3 +68,12 @@ function resetView() {
   pointY = 0;
   updateTransform();
 }
+
+
+const POIInfo = document.querySelector('.POIInfo');
+
+POIInfo.addEventListener('toggle', () => {
+  if (!POIInfo.open) {
+    POIInfo.style.height = '';
+  }
+});
